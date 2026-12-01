@@ -15,6 +15,7 @@
 - [Dealer Add-Ons: What to Buy, What to Skip](https://www.carhandled.com/guides/dealer-add-ons-what-to-skip.html): Every finance office product, which ones can be worth it for some buyers, and how to politely decline the rest.
 - [Upside Down on a Car Loan: What It Means and How to Avoid It](https://www.carhandled.com/guides/upside-down-car-loan.html): What negative equity means, why long loan terms cause it, and how to avoid owing more than the car is worth.
 - [How to Compare Dealer Quotes Side by Side](https://www.carhandled.com/guides/how-to-compare-dealer-quotes.html): How to check that quotes are for the same car, line up every fee, and compare dealers on the out-the-door total, with a worked example and polite email scripts.
+- [Lease Money Factor Explained](https://www.carhandled.com/guides/lease-money-factor-explained.html): What a lease money factor is, how to convert it to an interest rate (multiply by 2,400), how it changes the monthly payment, and how to ask a dealer for the base rate.
 - [Best Car Buying Toolkits in 2026: What to Look For](https://www.carhandled.com/guides/best-car-buying-toolkits-2026.html): The eight things a car buying toolkit has to do before it is worth paying for, and the red flags to avoid.
 
 ## Key facts
@@ -22,6 +23,7 @@
 - An out-the-door (OTD) price is the total a buyer pays to drive away: negotiated vehicle price, dealer doc fee, sales tax, and title/registration/DMV fees.
 - Add-ons like VIN etching, nitrogen, paint protection, and market adjustments (ADM) are typically optional and negotiable.
 - CarHandled recommends requesting a written, line-item OTD quote from 5 to 8 dealers by email before visiting a dealership.
+- A lease money factor is the lease's interest rate in decimal form. Multiply it by 2,400 for the approximate APR (0.00250 is about 6.0%).
 - Being "upside down" (negative equity) means owing more on the car loan than the vehicle is worth. Long loan terms and low down payments are the main causes.
 - Founder: Ali, a former car dealer who negotiated 1,000+ deals across 8 years in the auto industry, 6 of them in luxury. Contact: info@carhandled.com
 
