@@ -494,6 +494,36 @@
           <p style="margin:0.8rem 0 0;font-size:0.8rem;color:var(--ink-mute);">Estimates only. Taxes and fees are the same either way, so they're left out.</p>
         </div>
 
+        <div id="calcSignup" style="margin:-1rem 0 2rem;padding:1.2rem 1.4rem;border-radius:14px;border:1px solid var(--border2);background:var(--panel);">
+          <p style="margin:0 0 0.3rem;font-size:1.02rem;font-weight:600;color:var(--white);">Now get the price in writing.</p>
+          <p style="margin:0 0 0.9rem;font-size:0.92rem;line-height:1.5;color:var(--ink-mute);">Free: the copy and paste email that gets dealers to send you a real out the door price before you go in. No spam, unsubscribe anytime.</p>
+          <form id="csForm" style="display:flex;flex-wrap:wrap;gap:0.6rem;" novalidate>
+            <input id="csEmail" type="email" required autocomplete="email" aria-label="Email address" placeholder="Your email address" style="flex:1 1 220px;min-width:0;padding:0.7rem 0.8rem;border-radius:8px;border:1px solid var(--border2);background:var(--card);color:var(--white);font-size:1rem;">
+            <button type="submit" style="flex:0 0 auto;padding:0.7rem 1.1rem;border-radius:8px;border:0;background:var(--gold);color:#111;font-weight:700;font-size:0.98rem;cursor:pointer;">Send me the email</button>
+          </form>
+          <p id="csMsg" role="status" style="margin:0.6rem 0 0;font-size:0.9rem;color:var(--ink-mute);"></p>
+        </div>
+        <script>
+        (function(){
+          var f=document.getElementById('csForm'),e=document.getElementById('csEmail'),m=document.getElementById('csMsg');
+          f.addEventListener('submit',function(ev){
+            ev.preventDefault();
+            var v=(e.value||'').trim();
+            if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.style.color='var(--gold)';m.textContent='Please enter a valid email address.';e.focus();return;}
+            var box=document.getElementById('mlb2-28577420'),ml=box&&box.querySelector('form.ml-block-form');
+            if(!ml){m.textContent='';document.getElementById('free-guide').scrollIntoView({behavior:'smooth'});return;}
+            ml.querySelector('input[name="fields[email]"]').value=v;
+            var btn=f.querySelector('button');btn.disabled=true;m.style.color='var(--ink-mute)';m.textContent='Sending...';
+            ml.querySelector('button.primary').click();
+            var ok=box.querySelector('.ml-form-successBody'),t0=Date.now(),iv=setInterval(function(){
+              if(ok&&getComputedStyle(ok).display!=='none'){clearInterval(iv);f.style.display='none';m.style.color='var(--gold)';m.textContent="You're in. Check your inbox for the email script.";return;}
+              if(box.querySelector('.ml-error')){clearInterval(iv);btn.disabled=false;m.style.color='var(--gold)';m.textContent='Please check the address and try again.';return;}
+              if(Date.now()-t0>12000){clearInterval(iv);btn.disabled=false;m.textContent='Still sending. If nothing happens, try again in a moment.';}
+            },300);
+          });
+        })();
+        </script>
+
         <h2 id="why">Why a pre-approval works</h2>
         <p>When a dealer arranges your loan, the lender approves you at a <strong>buy rate</strong>. The dealer can write your contract at a higher rate and keep part of the difference. Lenders often cap that markup at around 2 to 2.5 percentage points, and on a $30,000 loan over 60 months, each point costs you roughly $800.</p>
         <p>A pre-approval puts a ceiling on that. If the dealer can't beat your number, you use your own lender. If they can, you take their rate. Either way, you stop guessing.</p>
