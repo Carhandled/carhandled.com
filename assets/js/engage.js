@@ -20,6 +20,7 @@
   // 2. Read next
   var NEXT = {
     'what-is-out-the-door-price': ['out-the-door-price-email-guide', 'How to get a real OTD price by email', 'The exact emails to send so dealers put the full price in writing before you visit.'],
+    'out-the-door-price-calculator': ['how-to-compare-dealer-quotes', 'Compare dealer quotes line by line', 'Once you have two or three, here is how to see which one is really lower.'],
     'out-the-door-price-email-guide': ['how-to-compare-dealer-quotes', 'Compare dealer quotes line by line', 'Once the quotes come in, here is how to see which one is really lower.'],
     'how-to-compare-dealer-quotes': ['dealer-add-ons-what-to-skip', 'Dealer add-ons: what to buy, what to skip', 'What each add-on on a quote is, and which ones are worth keeping.'],
     'dealer-add-ons-what-to-skip': ['car-loan-pre-approval-leverage', 'Know your rate before you shop', 'Get a rate from your bank first, and see if 0% or the rebate saves more.'],
