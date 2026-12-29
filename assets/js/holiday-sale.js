@@ -49,7 +49,7 @@
     if (!document.getElementById('ch-sale-bar')) {
       var bar = document.createElement('a');
       bar.id = 'ch-sale-bar';
-      bar.href = '/#pricing';
+      bar.href = '/toolkit.html';
       bar.innerHTML = 'Holiday sale: Toolkit <s style="opacity:.6">$29</s> <strong>$9</strong> thru Dec 31&nbsp;&rarr;';
       bar.style.cssText = [
         'display:block', 'text-align:center', 'padding:9px 16px',

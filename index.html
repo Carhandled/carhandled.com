@@ -1360,7 +1360,7 @@
     (function(h,o,t,j,a,r){h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};h._hjSettings={hjid:6473373,hjsv:6};a=o.getElementsByTagName('head')[0];r=o.createElement('script');r.async=1;r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;a.appendChild(r);})(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
   </script>
   <link rel="preload" href="/assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/style/brand.css">
+  <link rel="stylesheet" href="/assets/style/brand.css?v=2">
 <style>.feature-bar,.float-cta,.hero-trust{display:none!important}.review-stars{display:none}</style>
 </head>
 
@@ -1373,7 +1373,7 @@
         <img src="/assets/img/wordmark-ink.svg" alt="CarHandled" width="300" height="60" class="brand-logo-img">
       </a>
       <nav class="header-nav" aria-label="Main navigation">
-        <a href="#pricing">Toolkit</a>
+        <a href="/toolkit.html">Toolkit</a>
         <a href="/guides/">Guides</a>
         <a href="/about.html">About</a>
         <a href="/faq.html">FAQ</a>
@@ -1384,7 +1384,7 @@
       </button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
-      <a href="#pricing">Toolkit</a>
+      <a href="/toolkit.html">Toolkit</a>
       <a href="/guides/">Guides</a>
       <a href="/about.html">About</a>
       <a href="/faq.html">FAQ</a>
@@ -1421,7 +1421,7 @@
           <a href="/guides/" class="btn btn--outline btn--hero">Read the guides</a>
         </div>
         <p class="hero-format" style="margin-top:14px">
-          <span>Want everything in one place? <a href="#pricing" style="color:inherit;text-decoration:underline">See the toolkit</a>.</span>
+          <span>Want everything in one place? <a href="/toolkit.html" style="color:inherit;text-decoration:underline">Look inside the toolkit</a>.</span>
         </p>
       </div>
 
@@ -1614,12 +1614,12 @@
         </a>
 
         <div class="proof-outcomes reveal">
-          <h3>What buyers report afterwards</h3>
+          <h3>What it helps you do</h3>
           <ul>
-            <li>Cleaner out-the-door offers in writing, before they ever step into a dealership.</li>
-            <li>Fewer add-ons and surprise fees showing up on the contract at delivery.</li>
-            <li>Clear payment math, with apples-to-apples comparisons across multiple dealers.</li>
-            <li>More confidence negotiating by email or in-store, because you know what to say.</li>
+            <li>Get a clean out the door price in writing, before you step into a dealership.</li>
+            <li>Spot add-ons and fees you didn’t ask for before you sign.</li>
+            <li>Check the payment math and compare dealers on the same numbers.</li>
+            <li>Know what to say, by email or in the store.</li>
           </ul>
           <p class="proof-disclaimer">Experiences vary by market, taxes/fees, credit profile, and vehicle selection.</p>
         </div>
@@ -1725,6 +1725,7 @@
           text-align: center; margin-top: 2rem; font-size: 0.9rem; color: var(--ink-mute);
         }
         .inside-note strong { color: var(--gold); font-weight: 500; }
+        .tk-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:0 0 1.5rem}.tk-strip img{width:100%;height:auto;border:2px solid #0E0E0E;border-radius:10px;background:#fff}@media(max-width:500px){.tk-strip{gap:.5rem}.tk-strip img{border-radius:7px}}
         @media (max-width: 800px) { .inside-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (max-width: 500px) { .inside-grid { grid-template-columns: 1fr; } }
       </style>
@@ -1733,9 +1734,16 @@
           <div class="section-label" style="justify-content:center;">
             <span class="eyebrow">What's inside</span>
           </div>
-          <h2>9 files. Delivered to your inbox instantly.</h2>
-          <p>No fluff, no filler. Every file does a job in the deal.</p>
+          <h2>A 36 page guide and 4 calculators.</h2>
+          <p>Nine files by email. These are real pages.</p>
         </div>
+
+        <a href="/toolkit.html" class="tk-strip" aria-label="Look inside the toolkit" onclick="gtag('event','look_inside_click',{location:'home'})">
+          <img src="/assets/img/toolkit/page-1.webp" width="760" height="984" loading="lazy" alt="Toolkit cover">
+          <img src="/assets/img/toolkit/page-16.webp" width="760" height="984" loading="lazy" alt="Toolkit page comparing a clean quote with a quote full of add-ons">
+          <img src="/assets/img/toolkit/page-29.webp" width="760" height="984" loading="lazy" alt="Toolkit page on finance office products, keep or skip">
+        </a>
+        <p style="text-align:center;margin:0 0 2.2rem"><a href="/toolkit.html" class="btn btn--outline">Look inside</a></p>
 
         <div class="inside-grid reveal">
           <div class="inside-card">
@@ -1788,7 +1796,7 @@
 
         <div class="price-card reveal">
           <div class="price-card-top">
-            <span class="price-tag">Emailed instantly · Free updates</span>
+            <span class="price-tag">Emailed in about a minute</span>
             <div class="price-title">Show up prepared. Leave with a deal you feel good about.</div>
             <div class="price-row">
               <span class="price-now">$29</span>
@@ -2006,7 +2014,7 @@
         <div class="footer-legal">
           <span>© 2026 CarHandled</span>
           <span class="sep">·</span>
-          <a href="/#pricing">Car buying toolkit</a>
+          <a href="/toolkit.html">Car buying toolkit</a>
           <span class="sep">·</span>
           <a href="#faq">FAQ</a>
           <span class="sep">·</span>
@@ -2075,7 +2083,7 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px 300px 0px' });
     revealEls.forEach(el => observer.observe(el));
 
     /* ── MailerLite success callback ── */
@@ -2128,7 +2136,7 @@
       update();
     })();
   </script>
-  <script src="/assets/js/holiday-sale.js" defer></script>
-  <script src="/assets/js/engage.js" defer></script>
+  <script src="/assets/js/holiday-sale.js?v=2" defer></script>
+  <script src="/assets/js/engage.js?v=2" defer></script>
 </body>
 </html>

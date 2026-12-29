@@ -67,4 +67,31 @@
     ['rcAmount', 'rcRebate', 'rcRate', 'rcTerm'].forEach(function (id) { $(id).addEventListener('input', calc); });
     calc(); used = false;
   }
+
+  // 4. Checkout clicks, one event name on every page
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://buy.stripe.com/"]');
+    if (a) ev('begin_checkout', { page_path: location.pathname });
+  });
+
+  // 5. After someone copies their first email, say what comes next. Shown once, never blocks the page.
+  var shown = false;
+  document.querySelectorAll('.copy-btn[data-target^="code-"]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (shown) return;
+      var src = document.getElementById(btn.getAttribute('data-target'));
+      if (!src) return;
+      shown = true;
+      var box = src.closest('.code-block, .template, .template-card, .code-wrap') || src.parentNode;
+      var a = document.createElement('a');
+      a.href = '/toolkit.html';
+      a.className = 'after-copy';
+      a.setAttribute('style', 'display:block;text-decoration:none;color:#0E0E0E;background:#D7FF3A;border:3px solid #0E0E0E;border-radius:14px;padding:1.1rem 1.25rem;margin:1rem 0 1.5rem;line-height:1.5');
+      a.innerHTML = '<strong style="display:block;font-size:1.05rem">Copied. Now what do you say when they write back?</strong>' +
+        'The toolkit has all 10 emails in order, and a sheet that compares the quotes for you. <span style="text-decoration:underline;font-weight:700">Look inside</span>';
+      a.addEventListener('click', function () { ev('after_copy_click', { page_path: location.pathname }); });
+      box.parentNode.insertBefore(a, box.nextSibling);
+      ev('after_copy_shown', { page_path: location.pathname });
+    });
+  });
 })();
