@@ -86,7 +86,7 @@
       var a = document.createElement('a');
       a.href = '/toolkit.html';
       a.className = 'after-copy';
-      a.setAttribute('style', 'display:block;text-decoration:none;color:#0E0E0E;background:#D7FF3A;border:3px solid #0E0E0E;border-radius:14px;padding:1.1rem 1.25rem;margin:1rem 0 1.5rem;line-height:1.5');
+      a.setAttribute('style', 'display:block;text-decoration:none;color:#0E0E0E;background:#fff;border:2px solid #0E0E0E;border-radius:14px;padding:1.1rem 1.25rem;margin:1rem 0 1.5rem;line-height:1.5');
       a.innerHTML = '<strong style="display:block;font-size:1.05rem">Copied. Now what do you say when they write back?</strong>' +
         'The toolkit has all 10 emails in order, and a sheet that compares the quotes for you. <span style="text-decoration:underline;font-weight:700">Look inside</span>';
       a.addEventListener('click', function () { ev('after_copy_click', { page_path: location.pathname }); });
