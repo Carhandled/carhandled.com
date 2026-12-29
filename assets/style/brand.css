@@ -143,3 +143,24 @@ body>header:not(.site-header) #hamburger span{background:var(--b-ink)!important}
 /* Dec 2026: readable text on the blue toolkit box */
 .final-cta p{color:#fff!important}
 .final-cta .eyebrow{color:var(--b-volt)!important}
+
+/* ---- Dec 29 2026: calmer colors ----
+   Cream and black carry the page. Blue marks the one thing that matters.
+   Lime stays on the logo check and the main button only. */
+.hero{background:var(--b-paper)!important;color:var(--b-ink)!important;border-bottom:2px solid var(--b-ink);
+  --white:#0E0E0E;--ink:#0E0E0E;--ink-dim:#3a372f;--ink-mute:#6b665b;--border:#E0D8C7;--border2:#D6CDB9;--card:#FFFFFF;--panel:#FFFFFF}
+.hero h1,.hero h2,.hero h3{color:var(--b-ink)!important}
+.hero p{color:var(--b-text2)!important}
+.hero h1 em,.hero h1 .accent,.hero h1 span,.hero h2 span{color:var(--b-blue)!important}
+.concierge-section h2 em,.concierge-section h2 span{color:var(--b-white)!important}
+.email-section,.ch-signup{background:var(--b-white)!important;border-top:2px solid var(--b-ink);border-bottom:2px solid var(--b-ink)}
+.ch-signup{border:2px solid var(--b-ink)!important}
+[class*="marquee"],[class*="ticker"]{background:var(--b-paper)!important}
+.mid-cta{background:var(--b-white)!important;border-width:2px!important;box-shadow:none!important}
+.final-cta{background:var(--b-ink)!important;box-shadow:none!important}
+.final-cta .eyebrow{color:#cfcac0!important}
+.price-tag{background:var(--b-ink)!important;color:var(--b-white)!important}
+.site-footer h3,.site-footer h4,.site-footer [class*="title"],.site-footer [class*="label"],.site-footer [class*="heading"]{color:var(--b-white)!important}
+.guide-card h3,.guides-section [class*="card"] h3,[class*="guide-card"] h3,[class*="guide"] a h3,.guide-tile h3,.guide-overlay h3,.guide-tile [class*="title"]{color:var(--b-white)!important}
+.ml-form-embedSubmit button,.ml-form-embedWrapper button.primary{color:var(--b-white)!important}
+.guide-card .guide-card-body p{color:var(--b-text2)!important}
